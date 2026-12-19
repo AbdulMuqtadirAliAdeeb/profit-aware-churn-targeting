@@ -1,0 +1,35 @@
+{
+  "selected_model": "CatBoost",
+  "threshold": 0.3173,
+  "best_params": {
+    "Logistic Regression": {
+      "C": 3
+    },
+    "Random Forest": {
+      "n_estimators": 500,
+      "min_samples_leaf": 1,
+      "max_features": 0.3,
+      "max_depth": 6
+    },
+    "XGBoost": {
+      "subsample": 1.0,
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.6
+    },
+    "LightGBM": {
+      "num_leaves": 31,
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    "CatBoost": {
+      "learning_rate": 0.05,
+      "l2_leaf_reg": 3,
+      "iterations": 100,
+      "depth": 4
+    },
+    "Neural Network (MLP)": {}
+  }
+}

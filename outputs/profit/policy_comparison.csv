@@ -1,0 +1,6 @@
+policy,contacted,churners_reached,profit_per_1000,low,high,main_policy_advantage,advantage_low,advantage_high
+Contact everyone,1.0,1.0,-14838.145,-18017.6477,-11287.33,25418.2658,23403.9366,27376.938
+All month-to-month customers,0.5615,0.8717,1902.7363,-706.8189,4663.8339,8677.3845,7377.7209,9998.0593
+Model: best-F1 threshold,0.3795,0.7674,8895.8209,6545.8667,11298.7406,1684.2999,857.7799,2522.7957
+Model: best-profit threshold,0.3284,0.7086,9741.5139,7449.1055,12092.234,838.607,-37.3802,1774.6457
+Model: per-customer value,0.3063,0.6471,10580.1208,8234.0473,13020.7274,0.0,0.0,0.0

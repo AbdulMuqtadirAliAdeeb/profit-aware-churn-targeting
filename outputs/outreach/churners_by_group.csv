@@ -1,0 +1,5 @@
+attribute,group,churners,Main team,Training list,No contact
+gender,Female,187,0.6417,0.1872,0.1711
+gender,Male,187,0.6524,0.1497,0.1979
+SeniorCitizen,0,278,0.5899,0.1763,0.2338
+SeniorCitizen,1,96,0.8125,0.1458,0.0417

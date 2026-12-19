@@ -1,0 +1,4 @@
+list,customers,share,actual_churn_rate,share_of_churners,avg_monthly_charge,profit_per_contact
+Main team,431,0.3063,0.5615,0.6471,85.3644,34.5388
+Training list,234,0.1663,0.2692,0.1684,72.9893,-19.2954
+No contact,742,0.5274,0.093,0.1845,48.7443,-42.1137

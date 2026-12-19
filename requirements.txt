@@ -1,0 +1,16 @@
+# Tested with Python 3.13
+pandas==2.2.3
+numpy==2.2.4
+matplotlib==3.10.1
+seaborn==0.13.2
+scikit-learn==1.6.1
+xgboost==3.0.0
+lightgbm==4.6.0
+catboost==1.2.8
+tensorflow==2.22.0
+shap==0.47.1
+aif360==0.6.1
+joblib==1.4.2
+ipykernel==6.29.5
+nbconvert==7.18.0
+pytest==9.2.0

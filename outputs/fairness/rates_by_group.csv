@@ -1,0 +1,5 @@
+attribute,group,customers,actual_churn_rate,flagged_rate,recall,false_positive_rate
+gender,Female,681,0.2746,0.3789,0.754,0.2368
+gender,Male,726,0.2576,0.3802,0.7807,0.2412
+SeniorCitizen,0,1175,0.2366,0.3294,0.7266,0.2062
+SeniorCitizen,1,232,0.4138,0.6336,0.8854,0.4559

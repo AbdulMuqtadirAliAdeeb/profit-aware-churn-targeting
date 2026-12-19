@@ -1,0 +1,3 @@
+attribute,disparate_impact,statistical_parity_difference,equal_opportunity_difference,average_odds_difference
+gender,0.9966,-0.0013,-0.0267,-0.0155
+SeniorCitizen,1.9238,0.3043,0.1588,0.2042
